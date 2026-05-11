@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" width="282.27778pt" height="282.27778pt" viewBox="0 0 282.27778 282.27778">
+<g enable-background="new">
+<clipPath id="cp0">
+<path transform="matrix(.27777777,0,0,-.27777777,0,282.27778)" d="M 596.004 642.477 L 885.535 642.477 L 651.297 472.293 L 740.77 196.934 L 506.531 367.117 L 272.297 196.934 L 361.766 472.293 L 127.531 642.477 L 417.063 642.477 L 506.531 917.836 L 596.004 642.477 Z "/>
+</clipPath>
+<g clip-path="url(#cp0)">
+<path transform="matrix(.27777777,0,0,-.27777777,0,282.27778)" d="M 127.531 196.934 L 885.53506 196.934 L 885.53506 917.836 L 127.531 917.836 Z " fill="#82b7e5"/>
+</g>
+<clipPath id="cp1">
+<path transform="matrix(.27777777,0,0,-.27777777,0,282.27778)" d="M 8 21 L 8 1016 L 1005 1016 L 1005 21 Z "/>
+</clipPath>
+<g clip-path="url(#cp1)">
+<path transform="matrix(.27777777,0,0,-.27777777,0,282.27778)" stroke-width="9.96264" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#000000" d="M 596.004 642.477 L 885.535 642.477 L 651.297 472.293 L 740.77 196.934 L 506.531 367.117 L 272.297 196.934 L 361.766 472.293 L 127.531 642.477 L 417.063 642.477 L 506.531 917.836 L 596.004 642.477 Z "/>
+</g>
+<clipPath id="cp2">
+<path transform="matrix(.27777777,0,0,-.27777777,0,282.27778)" d="M 584.816 627.082 L 838.156 627.082 L 633.203 478.176 L 711.488 237.234 L 506.531 386.145 L 301.574 237.234 L 379.863 478.176 L 174.906 627.082 L 428.246 627.082 L 506.531 868.023 L 584.816 627.082 Z "/>
+</clipPath>
+<g clip-path="url(#cp2)">
+<path transform="matrix(.27777777,0,0,-.27777777,0,282.27778)" d="M 174.906 237.234 L 838.156 237.234 L 838.156 868.023 L 174.906 868.023 Z " fill="#82b7e5"/>
+</g>
+<clipPath id="cp3">
+<path transform="matrix(.27777777,0,0,-.27777777,0,282.27778)" d="M 8 21 L 1005 21 L 1005 1016 L 8 1016 Z "/>
+</clipPath>
+<g clip-path="url(#cp3)">
+<path transform="matrix(.27777777,0,0,-.27777777,0,282.27778)" stroke-width="4.98132" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#000000" d="M 584.816 627.082 L 838.156 627.082 L 633.203 478.176 L 711.488 237.234 L 506.531 386.145 L 301.574 237.234 L 379.863 478.176 L 174.906 627.082 L 428.246 627.082 L 506.531 868.023 L 584.816 627.082 Z "/>
+</g>
+</g>
+</svg>
